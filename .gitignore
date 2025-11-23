@@ -1,4 +1,9 @@
+# Terraform local files
 .terraform/
 *.tfstate
 *.tfstate.*
 crash.log
+
+# Local overrides
+terraform.tfvars
+*.backup
